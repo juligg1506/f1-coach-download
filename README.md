@@ -30,6 +30,19 @@ Python oder sonst etwas muss **nicht** installiert werden.
 
 Tipp: Cockpit-Anzeige und Rangliste des Spiel-HUDs ausblenden, sonst ist alles doppelt.
 
+## Moza-Lenkrad (Pit House) gleichzeitig nutzen
+
+F1 25 kann die Telemetrie nur an **ein** Programm schicken. Deshalb empfängt der Coach die Daten
+und reicht sie an Moza Pit House weiter:
+
+1. Im Spiel bleibt alles wie oben (**Port 20777**). In Pit House **nicht** die Ein-Klick-Einrichtung
+   für F1 25 benutzen – die stellt das Spiel auf einen anderen Port um.
+2. Im Coach **F6** › Reiter **DATEN** › **Weiterleiten an Port** auf **22025** stellen.
+3. Pit House öffnen, F1 25 starten – das Lenkrad-Display bekommt jetzt die Daten.
+
+Klappt es nicht, in Pit House nachsehen, welchen Port es für F1 25 erwartet, und diesen Port
+im Coach einstellen. Für SimHub: dort den UDP-Port z. B. auf 20778 setzen und im Coach 20778 wählen.
+
 ## Tasten
 
 | Taste | Funktion |
