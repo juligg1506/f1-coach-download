@@ -26,7 +26,7 @@ Python oder sonst etwas muss **nicht** installiert werden.
 | UDP-IP-Adresse | **127.0.0.1** |
 | UDP-Port | **20777** |
 | UDP-Sendefrequenz | **60 Hz** |
-| UDP-Format | **2025** |
+| UDP-Format | **2026** (2025 geht auch, dann ohne S-Modus-Zonen) |
 
 Tipp: Cockpit-Anzeige und Rangliste des Spiel-HUDs ausblenden, sonst ist alles doppelt.
 
